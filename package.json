@@ -1,5 +1,14 @@
 {
   "dependencies": {
     "danfojs-node": "^1.2.0"
+  },
+  "devDependencies": {
+    "jest": "^30.2.0"
+  },
+  "scripts": {
+    "start": "NODE_NO_WARNINGS=1 node src/main.js",
+    "test": "NODE_NO_WARNINGS=1 jest",
+    "test:watch": "NODE_NO_WARNINGS=1 jest --watch",
+    "test:coverage": "NODE_NO_WARNINGS=1 jest --coverage"
   }
 }

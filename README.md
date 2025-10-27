@@ -18,19 +18,48 @@ A simple Node.js batch application that fetches and displays the average August 
 
 ## Installation
 ```bash
-npm install danfojs-node
+npm install
+```
+
+### Development Dependencies
+```bash
+npm install --save-dev
+```
+
+## Development
+
+### Testing
+```bash
+# テストの実行
+npm test
+
+# ウォッチモードでテストを実行
+npm run test:watch
+
+# カバレッジレポートの生成
+npm run test:coverage
 ```
 
 ## Usage
 ```bash
-node main.js [PrefectureName]
+npm start [PrefectureName]
+```
+
+または
+
+```bash
+node src/main.js [PrefectureName]
 ```
 
 ### Examples
 ```bash
-node main.js Tokyo
-node main.js Osaka
-node main.js
+npm start
+npm start Tokyo
+npm start Osaka
+
+# または
+node src/main.js 東京
+node src/main.js 大阪
 ```
 > If no argument is provided, "東京" (Tokyo) will be used by default.
 
@@ -69,8 +98,17 @@ node main.js
 ## Project Structure
 ```
 .
-├── main.js
+├── src/
+│   ├── main.js
+│   └── utils.js
+├── test/
+│   ├── main.unit.test.js
+│   ├── main.integration.test.js
+│   └── utils.unit.test.js
+├── coverage/
+│   └── (coverage reports)
 ├── package.json
+├── jest.config.js
 └── README.md
 ```
 
